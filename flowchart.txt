@@ -1,0 +1,64 @@
+Notebook
+-------------
+1. Importing the packages
+2. Exploring the dataset 
+	- Reading the image
+	- plotting the image
+3. Image Processing
+	- converting to blob object
+	- defining the class
+	- declaring the bounding box
+	- convert the array to a numpy array
+4. Loading the pre-trained model
+	- reading the network layers
+	- extract the output layers
+5. Image processing
+	- appending the image - annotation file and images
+	- converting bgr to rgb
+	- creating the mask
+	- resizing the image
+6. Data Augmentation
+	- randoming the image
+	- rotating the image
+	- transforming the image
+7. Installing the packages required 
+8. Processing the Data based on Yolo family
+9. Building the model 
+
+	SSD
+	FasterRCNN
+	Yolo v3
+	Yolo v5
+	Yolo v7
+	Yolo v7 - WSA
+	Yolo v5s6
+	Yolo v5x6
+	Yolo v8
+	Yolo v9
+
+10. Training the model
+11. Dumping the best model for detecting further
+
+
+FrontEnd
+--------
+
+12. Frontend is developed with help of Flask Framework, along with Registration and Login setup with support of Sqlite DB
+13. For the frontend we used the data for classifying and detecting
+14. User uploads an image for  detecting the objects
+15. The given input is preprocessed for detecting
+16. Trained model is used for detecting
+17. Final outcome is displayed through frontend
+
+
+Extension
+----------
+
+In the base paper, the author mentioned to use Yolo-WSA and different Yolo models for detecting the objects,
+As an extension we have applied  advance version of Yolo v5s6, v5x6, along with latest version of Yolo v8 and v9 for analysis and detection,
+With the above As an extension we can build the front end using flask framework for user testing with authentication.
+
+
+
+
+
